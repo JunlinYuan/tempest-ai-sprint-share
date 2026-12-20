@@ -1,0 +1,432 @@
+[data.archive_path]
+value = "frames.zip"
+source = "given"
+note = ""
+
+[data.camera_file_format]
+value = "zip_sweep_npz"
+source = "given"
+note = ""
+
+[data.run_sheet_path]
+value = ""
+source = "given"
+note = ""
+
+[data.reference_tracks_path]
+value = ""
+source = "given"
+note = ""
+
+[data.reference_tracks_units]
+value = "mm"
+source = "estimated"
+note = ""
+
+[data.reference_tracks_frame]
+value = "sweep"
+source = "estimated"
+note = ""
+
+[data.source_manifest_sha256]
+value = "19476b20520bed478096c1dc4fc9c95f18cc87cc2726de343a524d10cb8d37ea"
+source = "computed"
+note = ""
+
+[experiment.name]
+value = "two_class_6p"
+source = "given"
+note = ""
+
+[experiment.gas]
+value = "argon"
+source = "given"
+note = ""
+
+[experiment.pressure_pa]
+value = 1.0
+source = "given"
+note = ""
+
+[experiment.gas_temperature_k]
+value = 300.0
+source = "given"
+note = ""
+
+[experiment.voltage_v]
+value = 15.0
+source = "given"
+note = ""
+
+[experiment.epstein_accommodation]
+value = 1.26
+source = "given"
+note = ""
+
+[camera.width_px]
+value = 128
+source = "given"
+note = ""
+
+[camera.height_px]
+value = 128
+source = "given"
+note = ""
+
+[camera.bit_depth]
+value = 8
+source = "given"
+note = ""
+
+[camera.pixel_scale_mm]
+value = 0.05
+source = "given"
+note = ""
+
+[camera.frame_rate_hz]
+value = 2000.0
+source = "given"
+note = ""
+
+[camera.exposure_us]
+value = 200.0
+source = "given"
+note = ""
+
+[camera.raw_timestamp_meaning]
+value = "exposure_midpoint"
+source = "given"
+note = ""
+
+[camera.midpoint_offset_s]
+value = 0.0
+source = "given"
+note = ""
+
+[camera.origin_m]
+value = [
+    0.0,
+    0.0,
+    0.0,
+]
+source = "given"
+note = ""
+
+[camera.axis_signs]
+value = [
+    1,
+    1,
+    1,
+]
+source = "given"
+note = ""
+
+[camera.grey_codes]
+value = []
+source = "estimated"
+note = ""
+
+[camera.grey_code_counts]
+value = []
+source = "estimated"
+note = ""
+
+[camera.grey_linear_levels]
+value = []
+source = "estimated"
+note = ""
+
+[camera.grey_map_rule]
+value = "plain_linear"
+source = "estimated"
+note = ""
+
+[sweep.frames_per_sweep]
+value = 10
+source = "given"
+note = ""
+
+[sweep.sweep_rate_hz]
+value = 200.0
+source = "given"
+note = ""
+
+[sweep.sweep_pattern]
+value = "sawtooth"
+source = "given"
+note = ""
+
+[sweep.sweep_direction]
+value = "up"
+source = "given"
+note = ""
+
+[sweep.phase_offset_frames]
+value = 0
+source = "given"
+note = ""
+
+[sweep.forward_slice_indices]
+value = [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+]
+source = "given"
+note = ""
+
+[sweep.turn_slice_indices]
+value = [
+    0,
+]
+source = "given"
+note = ""
+
+[sweep.lit_slice_indices]
+value = [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+]
+source = "given"
+note = ""
+
+[sweep.slice_spacing_mm]
+value = 0.15
+source = "given"
+note = ""
+
+[optics.sheet_fwhm_mm]
+value = 0.3
+source = "given"
+note = ""
+
+[optics.sheet_profile]
+value = "gaussian"
+source = "given"
+note = ""
+
+[optics.spot_sigma_px]
+value = 0.9
+source = "given"
+note = ""
+
+[optics.spot_shape]
+value = "gaussian"
+source = "given"
+note = ""
+
+[optics.spot_shape_params]
+source = "given"
+note = ""
+
+[optics.spot_shape_params.value]
+
+[optics.spot_flux_counts]
+value = 1000.0
+source = "given"
+note = ""
+
+[optics.brightness_sd]
+value = 0.05
+source = "given"
+note = ""
+
+[optics.saturation_level]
+value = 255.0
+source = "given"
+note = ""
+
+[optics.background_by_slice_counts]
+value = [
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+    0.02,
+]
+source = "given"
+note = ""
+
+[optics.read_noise_counts]
+value = 0.12
+source = "given"
+note = ""
+
+[optics.shot_noise]
+value = true
+source = "given"
+note = ""
+
+[optics.gain_counts_per_e]
+value = 1.0
+source = "given"
+note = ""
+
+[optics.spots_per_lit_frame]
+value = 3.0
+source = "estimated"
+note = ""
+
+[optics.saturated_fraction]
+value = 0.0
+source = "estimated"
+note = ""
+
+[particles.count]
+value = 6
+source = "given"
+note = ""
+
+[particles.density_kg_m3]
+value = 2200.0
+source = "given"
+note = ""
+
+[particles.size_classes]
+source = "given"
+note = ""
+
+[[particles.size_classes.value]]
+diameter_um = 11.0
+count = 4
+drag_coeff_s_inv = 0.66501
+drag_source = "computed"
+charge_factor = 1.0
+charge_factor_source = "given"
+relative_brightness = 1.0
+relative_brightness_source = "given"
+source = "given"
+note = ""
+
+[[particles.size_classes.value]]
+diameter_um = 7.0
+count = 2
+drag_coeff_s_inv = 1.04501
+drag_source = "computed"
+charge_factor = 0.52
+charge_factor_source = "given"
+relative_brightness = 0.65
+relative_brightness_source = "given"
+source = "given"
+note = ""
+
+[particles.typical_speed_m_s]
+value = 0.015
+source = "estimated"
+note = ""
+
+[particles.typical_spacing_mm]
+value = 0.8
+source = "estimated"
+note = ""
+
+[particles.depth_spread_mm]
+value = 0.2
+source = "estimated"
+note = ""
+
+[particles.close_pass_rate_hz]
+value = 1.0
+source = "estimated"
+note = ""
+
+[forces.terms]
+value = [
+    "pair",
+    "trap",
+]
+source = "estimated"
+note = ""
+
+[benchmark.planar_only]
+value = false
+source = "estimated"
+note = ""
+
+[benchmark.close_pass_distance_mm]
+value = 0.5
+source = "given"
+note = ""
+
+[benchmark.reference_window_s]
+value = 0.05
+source = "given"
+note = ""
+
+[benchmark.reference_window_kernel]
+value = "savgol_poly2"
+source = "given"
+note = ""
+
+[benchmark.scaling_rule]
+value = ""
+source = "estimated"
+note = ""
+
+[benchmark.tol_spacing]
+value = 0.1
+source = "estimated"
+note = ""
+
+[benchmark.tol_speed]
+value = 0.15
+source = "estimated"
+note = ""
+
+[benchmark.tol_accel]
+value = 0.15
+source = "estimated"
+note = ""
+
+[benchmark.tol_depth_close_pass]
+value = 0.2
+source = "estimated"
+note = ""
+
+[benchmark.tol_image]
+value = 0.1
+source = "estimated"
+note = ""
+
+[benchmark.tol_saturated_near_zero]
+value = 0.02
+source = "estimated"
+note = ""
+
+[benchmark.tol_background_near_zero]
+value = 0.5
+source = "estimated"
+note = ""
+
+[benchmark.tol_moving_px]
+value = 0.05
+source = "estimated"
+note = ""
+
+[benchmark.tol_subpixel_bin]
+value = 0.1
+source = "estimated"
+note = ""
+
+[benchmark.scored_crlb_max_px]
+value = 0.1
+source = "given"
+note = ""

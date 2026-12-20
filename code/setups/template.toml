@@ -1,0 +1,116 @@
+# Experiment setup template for tempest-track (<name>.toml beside <name>.tracker.toml).
+# Copy to setups/<run>.toml and fill run-sheet values; calibrate fills measured slots.
+# Allowed source labels: "from the run sheet", "measured", "estimated", "assumed",
+#   "computed", "given", "published, unconfirmed", "published, ambiguous", "fitted".
+
+[data]
+archive_path = { value = "", source = "given", note = "" }
+camera_file_format = { value = "", source = "given", note = "" }
+run_sheet_path = { value = "", source = "given", note = "" }
+reference_tracks_path = { value = "", source = "given", note = "" }
+reference_tracks_units = { value = "mm", source = "estimated", note = "" }
+reference_tracks_frame = { value = "sweep", source = "estimated", note = "" }
+source_manifest_sha256 = { value = "", source = "measured", note = "" }
+source_archive_sha256 = { value = "", source = "measured", note = "" }
+
+[experiment]
+name = { value = "", source = "given", note = "" }
+gas = { value = "", source = "published, unconfirmed", note = "" }
+pressure_pa = { value = "", source = "from the run sheet", note = "" }
+gas_temperature_k = { value = "", source = "estimated", note = "" }
+voltage_v = { value = "", source = "from the run sheet", note = "" }
+epstein_accommodation = { value = "", source = "estimated", note = "" }
+
+[camera]
+width_px = { value = "", source = "measured", note = "" }
+height_px = { value = "", source = "measured", note = "" }
+bit_depth = { value = "", source = "measured", note = "" }
+pixel_scale_mm = { value = "", source = "from the run sheet", note = "" }
+frame_rate_hz = { value = "", source = "from the run sheet", note = "" }
+exposure_us = { value = "", source = "measured", note = "" }
+raw_timestamp_meaning = { value = "", source = "estimated", note = "" }
+midpoint_offset_s = { value = "", source = "estimated", note = "" }
+origin_m = { value = [0.0, 0.0, 0.0], source = "estimated", note = "" }
+axis_signs = { value = [1, 1, 1], source = "estimated", note = "" }
+grey_codes = { value = [], source = "estimated", note = "" }
+grey_code_counts = { value = [], source = "estimated", note = "" }
+grey_linear_levels = { value = [], source = "estimated", note = "" }
+grey_map_rule = { value = "plain_linear", source = "estimated", note = "" }
+
+[sweep]
+frames_per_sweep = { value = "", source = "from the run sheet", note = "" }
+sweep_rate_hz = { value = "", source = "from the run sheet", note = "" }
+sweep_pattern = { value = "", source = "estimated", note = "" }
+sweep_direction = { value = "", source = "estimated", note = "" }
+phase_offset_frames = { value = "", source = "estimated", note = "" }
+forward_slice_indices = { value = [], source = "estimated", note = "" }
+turn_slice_indices = { value = [], source = "estimated", note = "" }
+lit_slice_indices = { value = [], source = "estimated", note = "" }
+slice_spacing_mm = { value = "", source = "from the run sheet", note = "" }
+
+[optics]
+sheet_fwhm_mm = { value = "", source = "estimated", note = "" }
+sheet_profile = { value = "", source = "estimated", note = "" }
+spot_sigma_px = { value = "", source = "measured", note = "" }
+spot_shape = { value = "", source = "estimated", note = "" }
+spot_shape_params = { value = {}, source = "estimated", note = "" }
+spot_flux_counts = { value = "", source = "measured", note = "" }
+brightness_sd = { value = "", source = "measured", note = "" }
+saturation_level = { value = "", source = "measured", note = "" }
+background_by_slice_counts = { value = [], source = "measured", note = "" }
+read_noise_counts = { value = "", source = "measured", note = "" }
+shot_noise = { value = true, source = "estimated", note = "" }
+gain_counts_per_e = { value = 1.0, source = "estimated", note = "" }
+spots_per_lit_frame = { value = "", source = "measured", note = "" }
+saturated_fraction = { value = "", source = "measured", note = "" }
+spot_sigma_focus_px = { value = "", source = "measured", note = "" }
+spot_defocus_px_per_sl = { value = "", source = "measured", note = "" }
+spot_focus_sl = { value = "", source = "measured", note = "" }
+spot_sigma_sweep_sd_px = { value = "", source = "measured", note = "" }
+sheet_fwhm_up_mm = { value = "", source = "measured", note = "" }
+sheet_fwhm_down_mm = { value = "", source = "measured", note = "" }
+sheet_exponents = { value = "", source = "measured", note = "" }
+brightness_crossing_sd = { value = "", source = "measured", note = "" }
+brightness_sweep_sd = { value = "", source = "measured", note = "" }
+pixel_crosstalk = { value = "", source = "measured", note = "" }
+spot_skew_px = { value = "", source = "measured", note = "" }
+spot_skew_above_focus = { value = "", source = "measured", note = "" }
+spot_sigma_focus_y_px = { value = "", source = "measured", note = "" }
+spot_x_exponent = { value = "", source = "measured", note = "" }
+
+[particles]
+count = { value = "", source = "from the run sheet", note = "" }
+density_kg_m3 = { value = "", source = "published, unconfirmed", note = "" }
+size_classes = { value = [], source = "published, unconfirmed", note = "" }
+typical_speed_m_s = { value = "", source = "estimated", note = "" }
+typical_spacing_mm = { value = "", source = "estimated", note = "" }
+depth_spread_mm = { value = "", source = "estimated", note = "" }
+close_pass_rate_hz = { value = "", source = "estimated", note = "" }
+class_depth_sd_mm = { value = [], source = "measured", note = "" }
+class_height_sd_mm = { value = [], source = "measured", note = "" }
+class_rms_radius_mm = { value = [], source = "measured", note = "" }
+
+[forces]
+terms = { value = ["pair", "trap"], source = "estimated", note = "" }
+
+[benchmark]
+planar_only = { value = false, source = "estimated", note = "" }
+close_pass_distance_mm = { value = "", source = "estimated", note = "" }
+reference_window_s = { value = "", source = "estimated", note = "" }
+reference_window_kernel = { value = "", source = "estimated", note = "" }
+scaling_rule = { value = "", source = "estimated", note = "" }
+tol_spacing = { value = 0.10, source = "estimated", note = "" }
+tol_speed = { value = 0.15, source = "estimated", note = "" }
+tol_accel = { value = 0.15, source = "estimated", note = "" }
+tol_depth_close_pass = { value = 0.20, source = "estimated", note = "" }
+tol_image = { value = 0.10, source = "estimated", note = "" }
+tol_saturated_near_zero = { value = 0.02, source = "estimated", note = "" }
+tol_background_near_zero = { value = 0.5, source = "estimated", note = "" }
+tol_moving_px = { value = 0.05, source = "estimated", note = "" }
+tol_subpixel_bin = { value = 0.10, source = "estimated", note = "" }
+scored_crlb_max_px = { value = 0.10, source = "given", note = "" }
+
+[simulation]
+# Omitted from public copies of benchmark-set setups; excluded from setup_digest.
+force_params = { value = {}, source = "estimated", note = "" }
+dust_temperature_k = { value = "", source = "estimated", note = "" }

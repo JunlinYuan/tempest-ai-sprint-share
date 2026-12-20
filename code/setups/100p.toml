@@ -1,0 +1,99 @@
+# Allowed source labels: "from the run sheet", "measured", "estimated", "assumed",
+#   "computed", "given", "published, unconfirmed", "published, ambiguous", "fitted".
+
+[data]
+archive_path = { value = "", source = "given", note = "" }
+camera_file_format = { value = "zip_tiff", source = "given", note = "" }
+run_sheet_path = { value = "", source = "given", note = "" }
+reference_tracks_path = { value = "", source = "given", note = "" }
+reference_tracks_units = { value = "mm", source = "estimated", note = "" }
+reference_tracks_frame = { value = "sweep", source = "estimated", note = "" }
+source_manifest_sha256 = { value = "", source = "measured", note = "" }
+
+[experiment]
+name = { value = "100p", source = "estimated", note = "" }
+gas = { value = "argon", source = "published, unconfirmed", note = "" }
+pressure_pa = { value = 0.75, source = "from the run sheet", note = "" }
+gas_temperature_k = { value = 300.0, source = "estimated", note = "" }
+voltage_v = { value = 17, source = "from the run sheet", note = "" }
+epstein_accommodation = { value = 1.44, source = "published, unconfirmed", note = "" }
+
+[camera]
+width_px = { value = 752, source = "estimated", note = "" }
+height_px = { value = 592, source = "estimated", note = "" }
+bit_depth = { value = 8, source = "measured", note = "" }
+pixel_scale_mm = { value = 0.0439, source = "from the run sheet", note = "" }
+frame_rate_hz = { value = 4000, source = "from the run sheet", note = "" }
+exposure_us = { value = 124.323415, source = "measured", note = "" }
+raw_timestamp_meaning = { value = "unconfirmed", source = "estimated", note = "" }
+midpoint_offset_s = { value = 0.0, source = "estimated", note = "" }
+origin_m = { value = [-0.01690873285291901, -0.013126383897989572, -0.0012524791035207123], source = "estimated", note = "" }
+axis_signs = { value = [1, 1, 1], source = "fitted", note = "" }
+grey_codes = { value = [0, 2, 5, 8, 10, 13, 15, 18, 20, 23, 26, 28, 31, 33, 36, 38, 41, 43, 46, 48, 51, 53, 55, 57, 59, 62, 64, 66, 68, 70, 72, 73, 75, 77, 79, 81, 82, 84, 86, 87, 89, 91, 92, 94, 95, 97, 98, 100, 101, 103, 104, 106, 107, 108, 110, 111, 113, 114, 115, 117, 118, 119, 120, 122, 123, 124, 125, 127, 128, 129, 130, 131, 133, 134, 135, 136, 137, 138, 139, 140, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255], source = "measured", note = "" }
+grey_code_counts = { value = [12680912706, 65315940, 833251, 513891, 8, 378540, 300263, 248858, 47262, 165468, 185265, 164911, 114768, 35949, 131837, 123935, 88627, 49634, 85380, 97600, 72515, 41009, 70856, 82504, 78985, 59279, 32854, 57611, 67336, 51377, 28708, 50732, 60053, 44016, 25431, 54848, 41773, 39681, 48255, 21218, 36488, 34991, 42825, 18859, 40296, 31503, 29928, 36263, 16027, 34751, 19672, 33067, 13468, 31523, 17836, 30149, 12728, 27887, 21640, 22127, 26179, 11120, 19623, 20252, 24349, 10812, 23448, 17859, 17877, 10009, 21747, 16082, 16658, 20527, 8944, 15299, 19198, 15176, 8321, 14292, 17750, 14130, 7798, 13762, 16923, 16264, 13136, 7277, 12323, 15437, 15097, 3701, 11675, 14364, 14405, 11080, 3229, 13619, 13428, 13199, 141, 12812, 12796, 12595, 120, 24388, 11757, 11873, 0, 11563, 11231, 11066, 10889, 10754, 10590, 2253, 8376, 20094, 7601, 2447, 9527, 9679, 18922, 9041, 8812, 10798, 6910, 8509, 6528, 10511, 8152, 9464, 7983, 6177, 13479, 3279, 11502, 7008, 3101, 12506, 5269, 9534, 5200, 11389, 2611, 9752, 6098, 8625, 9146, 2495, 9938, 4379, 7634, 9097, 4127, 7227, 7686, 4763, 5718, 8295, 2045, 7742, 5287, 7482, 7250, 1918, 6992, 4863, 6767, 4679, 6673, 3606, 3604, 6960, 3427, 6698, 6517, 3310, 6446, 3029, 6107, 3079, 6030, 3010, 5802, 3406, 4901, 3356, 4904, 6038, 4998, 3571, 6349, 89566], source = "measured", note = "" }
+grey_linear_levels = { value = [0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0, 25.0, 26.0, 27.0, 28.0, 29.0, 30.0, 31.0, 32.0, 33.0, 34.0, 35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0, 51.0, 52.0, 53.0, 54.0, 55.0, 56.0, 57.0, 58.0, 59.0, 60.0, 61.0, 62.0, 63.0, 64.0, 65.0, 66.0, 67.0, 68.0, 69.0, 70.0, 71.0, 72.0, 73.0, 74.0, 75.0, 76.0, 77.0, 78.0, 79.0, 80.0, 80.88, 81.77028040189286, 82.67088866094637, 83.58187212080045, 84.50327801449704, 85.43515346549326, 86.37754548865857, 87.33050099125632, 88.2940667739096, 89.26828953155241, 90.25321585436575, 91.24889222869959, 92.25536503798065, 93.27268056360646, 94.30088498582575, 95.340024384606, 96.39014474048776, 97.45129193542651, 98.52351175362209, 99.60684988233598, 100.70135191269681, 101.80706334049421, 102.92402956696112, 104.0522958995454, 105.19190755266992, 106.34290964848242, 107.50534721759465, 108.67926519981125, 109.86470844484867, 111.06172171304404, 112.2703496760544, 113.49063691754658, 114.72262793387762, 115.96636713476599, 117.221898843954, 118.4892672998613, 119.76851665622988, 121.0596909827605, 122.36283426574062, 123.67799040866478, 125.00520323284626, 126.34451647802132, 127.69597380294559, 129.059618785983, 130.4354949256869, 131.82364564137455, 133.22411427369363, 134.63694408518242, 136.06217826082258, 137.4998599085853, 138.95003205997082, 140.41273767054128, 141.88801962044718, 143.3759207149475, 144.87648368492347, 146.38975118738634, 147.91576580597928, 149.45457005147284, 151.00620636225523, 152.5707171048163, 154.14814457422642, 155.73853099460928, 157.34191851960964, 158.9583492328557, 160.587865148416, 162.23050821125116, 163.8863202976607, 165.55534321572475, 167.23761870574066, 168.9331884406552, 170.64209402649112, 172.36437700277014, 174.10007884293037, 175.8492409547397, 177.61190468070427, 179.38811129847298, 181.1779020212373, 182.98131799812705, 184.79840031460154, 186.62918999283715, 188.47372799211035, 190.33205520917681, 192.20421247864664, 194.09024057335563, 195.99018020473238, 197.90407202316243, 199.83195661834748, 201.77387451966194, 203.72986619650544, 205.6999720586516, 207.68423245659352, 209.68268768188574, 211.69537796748259, 213.7223434880736, 215.76362436041478, 217.81926064365774, 219.88929233967448, 221.97375939337962, 224.07270169304937, 226.18615907063707, 228.31417130208627, 230.45677810764036, 232.61401915214896, 234.7859340453723, 236.9725623422818, 239.17394354335795, 241.39011709488602, 243.62112238924794, 245.86699876521257, 248.12778550822213, 250.40352185067687, 252.69424697221663, 255.0], source = "estimated", note = "" }
+grey_map_rule = { value = "sparse_rank_smooth_tail(c_dense=142,top=S)", source = "estimated", note = "" }
+
+[sweep]
+frames_per_sweep = { value = 20, source = "from the run sheet", note = "" }
+sweep_rate_hz = { value = 200.0, source = "from the run sheet", note = "" }
+sweep_pattern = { value = "sawtooth", source = "estimated", note = "" }
+sweep_direction = { value = "up", source = "fitted", note = "" }
+phase_offset_frames = { value = 0, source = "estimated", note = "" }
+forward_slice_indices = { value = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], source = "estimated", note = "" }
+turn_slice_indices = { value = [0], source = "estimated", note = "" }
+lit_slice_indices = { value = [0, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], source = "estimated", note = "" }
+slice_spacing_mm = { value = 0.1253, source = "from the run sheet", note = "" }
+
+[optics]
+sheet_fwhm_mm = { value = 0.23106694247223433, source = "measured", note = "" }
+sheet_profile = { value = "gaussian", source = "estimated", note = "" }
+spot_sigma_px = { value = 0.49389601897617935, source = "measured", note = "" }
+spot_shape = { value = "gaussian", source = "estimated", note = "" }
+spot_shape_params = { value = {}, source = "estimated", note = "" }
+spot_flux_counts = { value = 794.2867530220753, source = "estimated", note = "" }
+brightness_sd = { value = 0.29634733373516825, source = "estimated", note = "" }
+saturation_level = { value = 255.0, source = "measured", note = "" }
+background_by_slice_counts = { value = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], source = "estimated", note = "" }
+read_noise_counts = { value = 0.17323703447426417, source = "estimated", note = "" }
+shot_noise = { value = true, source = "estimated", note = "" }
+gain_counts_per_e = { value = 1.0, source = "estimated", note = "" }
+spots_per_lit_frame = { value = 45.1912275855719, source = "estimated", note = "" }
+saturated_fraction = { value = 0.079035065713991, source = "measured", note = "" }
+
+[particles]
+count = { value = 100, source = "estimated", note = "" }
+density_kg_m3 = { value = 1510.0, source = "published, unconfirmed", note = "" }
+size_classes = { value = [
+    { diameter_um = 12.8, count = 67, drag_coeff_s_inv = 0.71369, drag_source = "computed", charge_factor = 1.0, charge_factor_source = "given", relative_brightness = 1.0, relative_brightness_source = "given", source = "published, unconfirmed", note = "" },
+    { diameter_um = 8.00, count = 33, drag_coeff_s_inv = 1.1419, drag_source = "computed", charge_factor = 0.625, charge_factor_source = "assumed", relative_brightness = 0.5614, relative_brightness_source = "measured", source = "given", note = "" },
+], source = "estimated", note = "" }
+typical_speed_m_s = { value = 0.02638143901026975, source = "measured", note = "" }
+typical_spacing_mm = { value = 1.0111508521007209, source = "measured", note = "" }
+depth_spread_mm = { value = 0.2101200537724713, source = "measured", note = "" }
+close_pass_rate_hz = { value = 308.5432898242774, source = "estimated", note = "" }
+
+[forces]
+terms = { value = ["pair", "trap"], source = "estimated", note = "" }
+
+[benchmark]
+planar_only = { value = false, source = "estimated", note = "" }
+close_pass_distance_mm = { value = 0.5056, source = "computed", note = "" }
+reference_window_s = { value = 0.08, source = "published, unconfirmed", note = "" }
+reference_window_kernel = { value = "savgol_poly2", source = "assumed", note = "" }
+scaling_rule = { value = "constant areal density, same layers: particles.count, optics.spots_per_lit_frame and particles.close_pass_rate_hz x N/N0; size-class counts by largest remainder; camera.width_px and camera.height_px x sqrt(N/N0), rounded up to 16 px, grown about the frame centre", source = "estimated", note = "" }
+tol_spacing = { value = 0.10, source = "estimated", note = "" }
+tol_speed = { value = 0.15, source = "estimated", note = "" }
+tol_accel = { value = 0.15, source = "estimated", note = "" }
+tol_depth_close_pass = { value = 0.20, source = "estimated", note = "" }
+tol_image = { value = 0.10, source = "estimated", note = "" }
+tol_saturated_near_zero = { value = 0.02, source = "estimated", note = "" }
+tol_background_near_zero = { value = 0.5, source = "estimated", note = "" }
+tol_moving_px = { value = 0.05, source = "estimated", note = "" }
+tol_subpixel_bin = { value = 0.10, source = "estimated", note = "" }
+scored_crlb_max_px = { value = 0.10, source = "given", note = "" }
+
+[simulation]
+# Omitted from public copies of benchmark-set setups; excluded from setup_digest.
+force_params = { value = {}, source = "estimated", note = "" }
+dust_temperature_k = { value = "", source = "estimated", note = "" }

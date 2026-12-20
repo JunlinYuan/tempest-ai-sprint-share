@@ -1,0 +1,25 @@
+set shell := ["sh", "-cu"]
+
+default:
+    @just --list
+
+calibrate *args:
+    uv run -m tempest_track calibrate {{args}}
+
+tune *args:
+    uv run -m tempest_track tune {{args}}
+
+simulate *args:
+    uv run -m tempest_track simulate {{args}}
+
+render *args:
+    uv run -m tempest_track render {{args}}
+
+track *args:
+    uv run -m tempest_track track {{args}}
+
+score *args:
+    uv run -m tempest_track score {{args}}
+
+benchmark *args:
+    uv run -m tempest_track benchmark {{args}}

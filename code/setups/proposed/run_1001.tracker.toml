@@ -1,0 +1,270 @@
+[chain.default_method]
+value = "baseline"
+formula = "guardrail_1"
+tuned = false
+note = ""
+
+[chain.source_manifest_sha256]
+value = "d10bdf2f0dfe13fd304b95a780bab064cdb0650e347e9a82e37c6e2253936122"
+formula = "from_calibrate_manifest"
+tuned = false
+note = ""
+
+[detect.threshold_counts]
+value = 5.9483
+formula = "max(5*noise_sd, 0.35*flux_min*erf(0.5/(sqrt(2)*optics.spot_sigma_px))^2); noise_sd^2 = optics.gain_counts_per_e*median(optics.background_by_slice_counts) if optics.shot_noise + optics.read_noise_counts^2 + grey_step(camera.grey_codes, camera.grey_linear_levels)^2/12; flux_min = flux where the position bound (render.exposure_crlb at optics.spot_sigma_px) equals benchmark.scored_crlb_max_px"
+tuned = false
+note = ""
+
+[detect.diameter_px]
+value = 5
+formula = "max(3, 2*ceil(3*optics.spot_sigma_px)+1)"
+tuned = false
+note = ""
+
+[detect.minmass]
+value = 15.0811
+formula = "max(12*noise_sd, 0.45*flux_min); noise_sd^2 = optics.gain_counts_per_e*median(optics.background_by_slice_counts) if optics.shot_noise + optics.read_noise_counts^2 + grey_step(camera.grey_codes, camera.grey_linear_levels)^2/12; flux_min = flux where the position bound (render.exposure_crlb at optics.spot_sigma_px) equals benchmark.scored_crlb_max_px"
+tuned = false
+note = ""
+
+[detect.split_limit_px]
+value = 1.8818567040666945
+formula = "4*optics.spot_sigma_px"
+tuned = false
+note = ""
+
+[depth.join_radius_px]
+value = 2.352320880083368
+formula = "5*optics.spot_sigma_px"
+tuned = false
+note = ""
+
+[depth.join_max_spots]
+value = 2
+formula = "max(2, ceil(optics.sheet_fwhm_mm/sweep.slice_spacing_mm)); 2 without a sheet width"
+tuned = false
+note = ""
+
+[depth.symmetric_sheet]
+value = ""
+formula = ""
+tuned = false
+note = ""
+
+[depth.chain_cleanup]
+value = true
+formula = "true (3D intra-sweep chain cleanup; planar setups skip it)"
+tuned = false
+note = ""
+
+[link.search_radius_mm]
+value = 0.4449
+formula = "min(4*particles.typical_speed_m_s/sweep.sweep_rate_hz*1e3, 0.45*particles.typical_spacing_mm)"
+tuned = false
+note = ""
+
+[link.memory_sweeps]
+value = 3
+formula = "max(2, round(0.2*benchmark.reference_window_s*sweep.sweep_rate_hz))"
+tuned = false
+note = ""
+
+[link.final_trim_px]
+value = 2.352320880083368
+formula = "5*optics.spot_sigma_px"
+tuned = false
+note = ""
+
+[link.final_min_sweeps]
+value = 3
+formula = "3 (the fewest sweeps, as an inclusive span, that give an acceleration when none is missing)"
+tuned = false
+note = ""
+
+[link.final_exchange_sweeps]
+value = ""
+formula = ""
+tuned = false
+note = ""
+
+[link.final_exchange_sd]
+value = ""
+formula = ""
+tuned = false
+note = ""
+
+[link.final_exchange_min_signals]
+value = ""
+formula = ""
+tuned = false
+note = ""
+
+[link.brightness_weight]
+value = 0.0584
+formula = "sigma/R from a run's tool tracks: sigma the median miss of the tool's two-point prediction over 1.538 (3D) or 1.177 (planar), or geom_mean(max(axis_scales_m, max(axis_scales_m)/3))/R with --link-scales-from"
+tuned = false
+note = ""
+
+[link.young_brightness]
+value = true
+formula = "true with link.brightness_weight (--link-scales-from)"
+tuned = false
+note = ""
+
+[link.edge_trim]
+value = true
+formula = "true (--link-scales-from)"
+tuned = false
+note = ""
+
+[link.identity_odds]
+value = 20
+formula = "20 (an exchange must be 20 times likelier than the rows as linked)"
+tuned = false
+note = ""
+
+[link.second_search_odds]
+value = 20
+formula = "20 (a missed sweep is filled when the particle is 20 times likelier there than not; empty for a planar setup or without the final-track step)"
+tuned = false
+note = ""
+
+[link.axis_scales_m]
+value = [
+    9.5144e-06,
+    9.95966e-06,
+    5.40615e-05,
+]
+formula = "max(1.4826*median(|miss_axis|), loc_noise_floor) over unambiguous Pass-1 links"
+tuned = false
+note = ""
+
+[link.stitch_max_gap_sweeps]
+value = 5
+formula = "max missing sweeps <= max(memory_sweeps, round(smoothing_window_s/dt)) keeping midpoint uncertainty under half 10th-pct spacing"
+tuned = false
+note = ""
+
+[link.join_cut_tracks]
+value = true
+formula = ""
+tuned = false
+note = ""
+
+[link.refit_odds]
+value = 20
+formula = ""
+tuned = false
+note = ""
+
+[link.motion_exchange_odds]
+value = 20
+formula = ""
+tuned = false
+note = ""
+
+[link.edge_drop_probability]
+value = 0.5
+formula = ""
+tuned = false
+note = ""
+
+[link.correction_scales]
+formula = ""
+tuned = false
+note = ""
+
+[link.correction_scales.value]
+edge_band_px = 1.0
+inside_px = 2.0
+close_pass_px = 10.0
+edge_noise_px = 0.6
+edge_start_px = 0.7
+model_edge_px = 5.0
+model_alone_px = 12.0
+edge_others_px = 10.0
+top_speed_px = 12.0
+neighbour_margin_px = 2.0
+light_margin_px = 3.0
+same_place = 0.4
+spot_log_width_px = [
+    -2.5,
+    1.5,
+]
+row_noise = [
+    0.05,
+    0.05,
+    0.04,
+]
+motion_row_noise = [
+    0.036,
+    0.036,
+    0.03,
+]
+prediction_floor = [
+    0.03,
+    0.03,
+    0.05,
+]
+prediction_cap = 5.0
+edge_floor = 0.02
+hold_noise = 0.02
+model_prior_px = 0.1
+move_min = [
+    0.35,
+    0.35,
+    0.5,
+]
+pair_ranges_mm = [
+    0.15,
+    0.3,
+    0.6,
+    1.2,
+]
+pair_min_mm = 0.05
+cut_brightness_log = 0.4
+short_track_brightness_log = 0.15
+slice_light_counts = 100.0
+
+[kinematics.smoothing_window_s]
+value = 0.08
+formula = "benchmark.reference_window_s"
+tuned = false
+note = ""
+
+[kinematics.averaging_window_s]
+value = 0.08
+formula = "benchmark.reference_window_s"
+tuned = false
+note = ""
+
+[baseline.settings_source]
+value = "estimated"
+note = ""
+
+[baseline.trackpy_params]
+note = ""
+
+[baseline.trackpy_params.value]
+diameter_xy = 5
+minmass_2d = 15.0811
+separation_xy = 4
+search_range_mm = 0.4449
+memory_sweeps = 3
+diameter_z = 5
+minmass_3d = 30.1622
+separation_z = 2
+
+[baseline.spiff_params]
+note = ""
+
+[baseline.spiff_params.value]
+enabled = true
+axes = [
+    "x",
+    "y",
+    "z",
+]
+n_bins = 32
+min_samples = 500

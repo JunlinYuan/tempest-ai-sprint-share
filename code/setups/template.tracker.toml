@@ -1,0 +1,49 @@
+# Tracker settings template for tempest-track (<name>.tracker.toml beside <name>.toml).
+# calibrate writes first values as formulas of named setup values; tune may update tunable slots.
+# Tuning never modifies [baseline] or the experiment setup file.
+
+[chain]
+default_method = { value = "baseline", formula = "guardrail_1", tuned = false, note = "" }
+source_manifest_sha256 = { value = "", formula = "from_calibrate_manifest", tuned = false, note = "" }
+
+[detect]
+threshold_counts = { value = "", formula = "", tuned = false, note = "" }
+diameter_px = { value = "", formula = "", tuned = false, note = "" }
+minmass = { value = "", formula = "", tuned = false, note = "" }
+split_limit_px = { value = "", formula = "", tuned = false, note = "" }
+
+[depth]
+join_radius_px = { value = "", formula = "", tuned = false, note = "" }
+join_max_spots = { value = "", formula = "", tuned = false, note = "" }
+symmetric_sheet = { value = "", formula = "", tuned = false, note = "" }
+chain_cleanup = { value = "", formula = "", tuned = false, note = "" }
+
+[link]
+search_radius_mm = { value = "", formula = "", tuned = false, note = "" }
+memory_sweeps = { value = 3, formula = "default_memory_sweeps", tuned = false, note = "" }
+final_trim_px = { value = "", formula = "", tuned = false, note = "" }
+final_min_sweeps = { value = "", formula = "", tuned = false, note = "" }
+final_exchange_sweeps = { value = "", formula = "", tuned = false, note = "" }
+final_exchange_sd = { value = "", formula = "", tuned = false, note = "" }
+final_exchange_min_signals = { value = "", formula = "", tuned = false, note = "" }
+brightness_weight = { value = "", formula = "", tuned = false, note = "" }
+young_brightness = { value = "", formula = "", tuned = false, note = "" }
+edge_trim = { value = "", formula = "", tuned = false, note = "" }
+identity_odds = { value = "", formula = "", tuned = false, note = "" }
+second_search_odds = { value = "", formula = "", tuned = false, note = "" }
+axis_scales_m = { value = "", formula = "", tuned = false, note = "" }
+stitch_max_gap_sweeps = { value = "", formula = "", tuned = false, note = "" }
+join_cut_tracks = { value = "", formula = "", tuned = false, note = "" }
+refit_odds = { value = "", formula = "", tuned = false, note = "" }
+motion_exchange_odds = { value = "", formula = "", tuned = false, note = "" }
+edge_drop_probability = { value = "", formula = "", tuned = false, note = "" }
+correction_scales = { value = "", formula = "", tuned = false, note = "" }
+
+[kinematics]
+smoothing_window_s = { value = "", formula = "", tuned = false, note = "" }
+averaging_window_s = { value = "", formula = "", tuned = false, note = "" }
+
+[baseline]
+settings_source = { value = "estimated", note = "" }
+trackpy_params = { value = {}, note = "" }
+spiff_params = { value = {}, note = "" }

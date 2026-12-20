@@ -1,0 +1,25 @@
+# Tracker settings template for tempest-track (<name>.tracker.toml beside <name>.toml).
+# calibrate writes first values as formulas of named setup values; tune may update tunable slots.
+# Tuning never modifies [baseline] or the experiment setup file.
+
+[chain]
+default_method = { value = "baseline", formula = "guardrail_1", tuned = false, note = "" }
+source_manifest_sha256 = { value = "", formula = "from_calibrate_manifest", tuned = false, note = "" }
+
+[detect]
+threshold_counts = { value = 5.945, formula = "max(5*noise_sd, 0.35*flux_min*erf(0.5/(sqrt(2)*optics.spot_sigma_px))^2); noise_sd^2 = optics.gain_counts_per_e*median(optics.background_by_slice_counts) if optics.shot_noise + optics.read_noise_counts^2 + grey_step(camera.grey_codes, camera.grey_linear_levels)^2/12; flux_min = flux where the position bound (render.exposure_crlb at optics.spot_sigma_px) equals benchmark.scored_crlb_max_px", tuned = false, note = "" }
+diameter_px = { value = 5, formula = "max(3, 2*ceil(3*optics.spot_sigma_px)+1)", tuned = false, note = "" }
+minmass = { value = 16.1184, formula = "max(12*noise_sd, 0.45*flux_min); noise_sd^2 = optics.gain_counts_per_e*median(optics.background_by_slice_counts) if optics.shot_noise + optics.read_noise_counts^2 + grey_step(camera.grey_codes, camera.grey_linear_levels)^2/12; flux_min = flux where the position bound (render.exposure_crlb at optics.spot_sigma_px) equals benchmark.scored_crlb_max_px", tuned = false, note = "" }
+
+[link]
+search_radius_mm = { value = 0.455, formula = "min(4*particles.typical_speed_m_s/sweep.sweep_rate_hz*1e3, 0.45*particles.typical_spacing_mm)", tuned = false, note = "" }
+memory_sweeps = { value = 3, formula = "max(2, round(0.2*benchmark.reference_window_s*sweep.sweep_rate_hz))", tuned = false, note = "" }
+
+[kinematics]
+smoothing_window_s = { value = 0.08, formula = "benchmark.reference_window_s", tuned = false, note = "" }
+averaging_window_s = { value = 0.08, formula = "benchmark.reference_window_s", tuned = false, note = "" }
+
+[baseline]
+settings_source = { value = "estimated", note = "" }
+trackpy_params = { value = {diameter_xy = 5,minmass_2d = 16.1184,separation_xy = 4,search_range_mm = 0.455,memory_sweeps = 3,diameter_z = 5,minmass_3d = 32.2368,separation_z = 2}, note = "" }
+spiff_params = { value = {enabled = true,axes = ["x", "y", "z"],n_bins = 32,min_samples = 500}, note = "" }

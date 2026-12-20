@@ -1,0 +1,20 @@
+{
+  "method": "baseline",
+  "setup": "data/run_1002/case/setup.toml",
+  "input": "data/run_1002/case/manifest.json",
+  "stages": [
+    {
+      "stage": "baseline",
+      "file": "data/run_1002/baseline/tracks.npz"
+    },
+    {
+      "stage": "kinematics",
+      "file": "data/run_1002/baseline/kinematics.npz"
+    },
+    {
+      "stage": "forces",
+      "file": "data/run_1002/baseline/forces.npz"
+    }
+  ],
+  "unavailable_by_design": []
+}

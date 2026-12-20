@@ -1,0 +1,1 @@
+"""Vendored verbatim reference implementations."""

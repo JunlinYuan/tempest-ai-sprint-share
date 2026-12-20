@@ -1,0 +1,1165 @@
+[data.archive_path]
+value = "frames.zip"
+source = "given"
+note = ""
+
+[data.camera_file_format]
+value = "zip_sweep_npz"
+source = "given"
+note = ""
+
+[data.run_sheet_path]
+value = ""
+source = "given"
+note = ""
+
+[data.reference_tracks_path]
+value = ""
+source = "given"
+note = ""
+
+[data.reference_tracks_units]
+value = "mm"
+source = "estimated"
+note = ""
+
+[data.reference_tracks_frame]
+value = "sweep"
+source = "estimated"
+note = ""
+
+[data.source_manifest_sha256]
+value = "33aa52b51e366eae7649312e927dfd40a31596b6e5acfb35beaa59d129a0ca73"
+source = "computed"
+note = ""
+
+[experiment.name]
+value = "15p"
+source = "given"
+note = ""
+
+[experiment.gas]
+value = "argon"
+source = "published, unconfirmed"
+note = ""
+
+[experiment.pressure_pa]
+value = 0.75
+source = "from the run sheet"
+note = ""
+
+[experiment.gas_temperature_k]
+value = 300.0
+source = "estimated"
+note = ""
+
+[experiment.voltage_v]
+value = 17
+source = "from the run sheet"
+note = ""
+
+[experiment.epstein_accommodation]
+value = 1.44
+source = "published, unconfirmed"
+note = ""
+
+[camera.response_params]
+source = "fitted"
+note = ""
+
+[camera.response_params.value]
+comb_bin_edges = "full"
+shot_noise_model = "gamma"
+temporal_read_noise_counts = 0.092059
+fpn_sigma_counts = 0.101152
+dark_spatial_quad = [
+    -0.02208,
+    0.387068,
+    -0.351154,
+    0.001587,
+    -0.309669,
+    -0.037197,
+]
+dark_slice_offsets = [
+    0.004248,
+    -0.00882,
+    -0.00956,
+    -0.009983,
+    -0.009545,
+    -0.010193,
+    -0.011495,
+    -0.009411,
+    -0.000332,
+    0.013031,
+    0.015077,
+    0.002368,
+    -0.004137,
+    -0.004021,
+    0.00033,
+    0.01262,
+    0.030802,
+    0.045959,
+    0.054594,
+    0.058754,
+]
+
+[camera.width_px]
+value = 288
+source = "measured"
+note = ""
+
+[camera.height_px]
+value = 224
+source = "measured"
+note = ""
+
+[camera.bit_depth]
+value = 8
+source = "measured"
+note = ""
+
+[camera.pixel_scale_mm]
+value = 0.0439
+source = "from the run sheet"
+note = ""
+
+[camera.frame_rate_hz]
+value = 4000
+source = "from the run sheet"
+note = ""
+
+[camera.exposure_us]
+value = 124.323415
+source = "measured"
+note = ""
+
+[camera.raw_timestamp_meaning]
+value = "unconfirmed"
+source = "estimated"
+note = ""
+
+[camera.midpoint_offset_s]
+value = 0.0
+source = "estimated"
+note = ""
+
+[camera.origin_m]
+value = [
+    -0.00672393285291901,
+    -0.005048783897989571,
+    -0.0012524791035207123,
+]
+source = "fitted"
+note = ""
+
+[camera.axis_signs]
+value = [
+    1,
+    1,
+    1,
+]
+source = "fitted"
+note = ""
+
+[camera.grey_codes]
+value = [
+    0,
+    2,
+    5,
+    8,
+    10,
+    13,
+    15,
+    18,
+    20,
+    23,
+    26,
+    28,
+    31,
+    33,
+    36,
+    38,
+    41,
+    43,
+    46,
+    48,
+    51,
+    53,
+    55,
+    57,
+    59,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    73,
+    75,
+    77,
+    79,
+    81,
+    82,
+    84,
+    86,
+    87,
+    89,
+    91,
+    92,
+    94,
+    95,
+    97,
+    98,
+    100,
+    101,
+    103,
+    104,
+    106,
+    107,
+    108,
+    110,
+    111,
+    113,
+    114,
+    115,
+    117,
+    118,
+    119,
+    120,
+    122,
+    123,
+    124,
+    125,
+    127,
+    128,
+    129,
+    130,
+    131,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+]
+source = "measured"
+note = ""
+
+[camera.grey_code_counts]
+value = [
+    6156799729,
+    33154519,
+    412342,
+    252202,
+    7,
+    185080,
+    146300,
+    121302,
+    23012,
+    81032,
+    90107,
+    80143,
+    56070,
+    17512,
+    64006,
+    60401,
+    43074,
+    24138,
+    41511,
+    47402,
+    35141,
+    19923,
+    34438,
+    40049,
+    38673,
+    28889,
+    16020,
+    28181,
+    32775,
+    24985,
+    13867,
+    24380,
+    29346,
+    21439,
+    12527,
+    26778,
+    20423,
+    19440,
+    23854,
+    10422,
+    17970,
+    17248,
+    21171,
+    9382,
+    19916,
+    15585,
+    14741,
+    17850,
+    7945,
+    17027,
+    9676,
+    16496,
+    6649,
+    15594,
+    8700,
+    14934,
+    6270,
+    13860,
+    10603,
+    10973,
+    12847,
+    5410,
+    9592,
+    9902,
+    12033,
+    5339,
+    11568,
+    8802,
+    8845,
+    5012,
+    10770,
+    7924,
+    8195,
+    10048,
+    4473,
+    7537,
+    9455,
+    7496,
+    4071,
+    6998,
+    8799,
+    6899,
+    3948,
+    6771,
+    8265,
+    8006,
+    6548,
+    3548,
+    6097,
+    7750,
+    7515,
+    1849,
+    5821,
+    6910,
+    7067,
+    5510,
+    1632,
+    6702,
+    6669,
+    6485,
+    70,
+    6310,
+    6265,
+    6230,
+    48,
+    12003,
+    5764,
+    5839,
+    0,
+    5707,
+    5544,
+    5578,
+    5393,
+    5288,
+    5213,
+    1104,
+    4118,
+    9920,
+    3802,
+    1247,
+    4719,
+    4712,
+    9357,
+    4483,
+    4419,
+    5309,
+    3439,
+    4201,
+    3165,
+    5236,
+    4142,
+    4782,
+    3953,
+    3083,
+    6745,
+    1655,
+    5718,
+    3510,
+    1550,
+    6366,
+    2650,
+    4741,
+    2673,
+    5800,
+    1319,
+    4950,
+    3067,
+    4415,
+    4513,
+    1306,
+    5110,
+    2186,
+    3867,
+    4605,
+    2151,
+    3709,
+    3928,
+    2421,
+    2890,
+    4235,
+    1079,
+    3995,
+    2717,
+    3784,
+    3723,
+    1004,
+    3504,
+    2469,
+    3500,
+    2419,
+    3410,
+    1853,
+    1818,
+    3583,
+    1805,
+    3473,
+    3347,
+    1724,
+    3288,
+    1600,
+    3201,
+    1603,
+    3195,
+    1610,
+    2962,
+    1728,
+    2566,
+    1745,
+    2518,
+    3159,
+    2571,
+    1843,
+    3296,
+    46248,
+]
+source = "measured"
+note = ""
+
+[camera.grey_linear_levels]
+value = [
+    0.0,
+    0.722845,
+    1.44727,
+    2.173279,
+    2.900878,
+    3.630071,
+    4.360865,
+    5.093264,
+    5.827273,
+    6.562899,
+    7.300146,
+    8.039019,
+    8.779524,
+    9.521667,
+    10.265453,
+    11.010887,
+    11.757975,
+    12.506723,
+    13.257135,
+    14.009218,
+    14.762976,
+    15.518417,
+    16.275544,
+    17.034365,
+    17.794884,
+    18.557108,
+    19.321041,
+    20.086691,
+    20.854062,
+    21.62316,
+    22.393992,
+    23.166563,
+    23.940879,
+    24.716946,
+    25.494769,
+    26.274356,
+    27.055711,
+    27.838842,
+    28.623753,
+    29.410451,
+    30.198943,
+    30.989233,
+    31.781329,
+    32.575237,
+    33.370963,
+    34.168512,
+    34.967893,
+    35.769109,
+    36.572169,
+    37.377078,
+    38.183843,
+    38.992471,
+    39.802966,
+    40.615338,
+    41.42959,
+    42.245731,
+    43.063767,
+    43.883704,
+    44.705549,
+    45.529309,
+    46.35499,
+    47.1826,
+    48.012144,
+    48.84363,
+    49.677065,
+    50.512455,
+    51.349807,
+    52.189128,
+    53.030425,
+    53.873706,
+    54.718977,
+    55.566245,
+    56.415517,
+    57.266801,
+    58.120103,
+    58.975431,
+    59.832792,
+    60.692193,
+    61.553641,
+    62.417145,
+    63.282711,
+    64.04612,
+    64.820084,
+    65.604706,
+    66.400092,
+    67.206347,
+    68.023579,
+    68.851898,
+    69.691415,
+    70.54224,
+    71.404489,
+    72.278275,
+    73.163716,
+    74.06093,
+    74.970036,
+    75.891156,
+    76.824413,
+    77.769932,
+    78.72784,
+    79.698264,
+    80.681336,
+    81.677186,
+    82.685949,
+    83.707761,
+    84.742759,
+    85.791084,
+    86.852877,
+    87.928281,
+    89.017444,
+    90.120514,
+    91.23764,
+    92.368975,
+    93.514676,
+    94.674898,
+    95.849802,
+    97.03955,
+    98.244307,
+    99.46424,
+    100.699519,
+    101.950318,
+    103.21681,
+    104.499174,
+    105.797592,
+    107.112247,
+    108.443326,
+    109.791019,
+    111.155519,
+    112.537022,
+    113.935727,
+    115.351838,
+    116.78556,
+    118.237102,
+    119.706678,
+    121.194504,
+    122.700801,
+    124.225793,
+    125.769707,
+    127.332775,
+    128.915234,
+    130.517322,
+    132.139284,
+    133.781369,
+    135.44383,
+    137.126923,
+    138.83091,
+    140.556058,
+    142.302639,
+    144.070928,
+    145.861207,
+    147.673762,
+    149.508885,
+    151.366873,
+    153.248028,
+    155.15266,
+    157.081081,
+    159.033611,
+    161.010577,
+    163.012311,
+    165.039151,
+    167.091442,
+    169.169536,
+    171.273792,
+    173.404574,
+    175.562255,
+    177.747216,
+    179.959844,
+    182.200534,
+    184.469689,
+    186.76772,
+    189.095048,
+    191.452099,
+    193.839311,
+    196.25713,
+    198.706011,
+    201.186417,
+    203.698824,
+    206.243715,
+    208.821584,
+    211.432936,
+    214.078288,
+    216.758164,
+    219.473103,
+    222.223655,
+    225.010381,
+    227.833855,
+    230.694664,
+    233.593406,
+    236.530695,
+    239.507157,
+    242.523432,
+    245.580177,
+    248.67806,
+    251.817767,
+    255.0,
+]
+source = "estimated"
+note = ""
+
+[camera.grey_map_rule]
+value = "camera_response(c_dense=142,top=255)"
+source = "estimated"
+note = ""
+
+[sweep.frames_per_sweep]
+value = 20
+source = "from the run sheet"
+note = ""
+
+[sweep.sweep_rate_hz]
+value = 200.0
+source = "from the run sheet"
+note = ""
+
+[sweep.sweep_pattern]
+value = "sawtooth"
+source = "estimated"
+note = ""
+
+[sweep.sweep_direction]
+value = "up"
+source = "fitted"
+note = ""
+
+[sweep.phase_offset_frames]
+value = 0
+source = "estimated"
+note = ""
+
+[sweep.forward_slice_indices]
+value = [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+]
+source = "estimated"
+note = ""
+
+[sweep.turn_slice_indices]
+value = [
+    0,
+]
+source = "estimated"
+note = ""
+
+[sweep.lit_slice_indices]
+value = [
+    0,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+]
+source = "estimated"
+note = ""
+
+[sweep.slice_spacing_mm]
+value = 0.1253
+source = "from the run sheet"
+note = ""
+
+[optics.spot_sigma_focus_y_px]
+value = 0.31982
+source = "measured"
+note = ""
+
+[optics.sheet_params]
+source = "fitted"
+note = ""
+
+[optics.sheet_params.value]
+model = "split_gg_quartic"
+width_up_mm = 0.102244
+width_down_mm = 0.085893
+beta_up = 1.4645
+beta_down = 1.53304
+cutoff_up = 0.00412
+cutoff_down = 0.37559
+turn_span_scale = 1.11207
+turn_center_shift_sl = 1.68128
+
+[optics.sheet_fwhm_mm]
+value = 0.23173958581435494
+source = "measured"
+note = ""
+
+[optics.sheet_profile]
+value = "gaussian"
+source = "estimated"
+note = ""
+
+[optics.spot_sigma_px]
+value = 0.4824823711502405
+source = "measured"
+note = ""
+
+[optics.spot_shape]
+value = "gaussian"
+source = "estimated"
+note = ""
+
+[optics.spot_shape_params]
+source = "measured"
+note = ""
+
+[optics.spot_shape_params.value]
+angle_deg = -30.165
+log_ar_sweep_sd = 0.1803
+
+[optics.spot_shape_params.value.y_defocus]
+slope_px_per_sl = 0.11319
+focus_sl = 13.103
+
+[optics.spot_flux_counts]
+value = 889.9499
+source = "fitted"
+note = ""
+
+[optics.brightness_sd]
+value = 0.2528017348615303
+source = "estimated"
+note = ""
+
+[optics.saturation_level]
+value = 255.0
+source = "measured"
+note = ""
+
+[optics.background_by_slice_counts]
+value = [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+]
+source = "measured"
+note = ""
+
+[optics.read_noise_counts]
+value = 0.12571310142087436
+source = "measured"
+note = ""
+
+[optics.shot_noise]
+value = true
+source = "assumed"
+note = ""
+
+[optics.gain_counts_per_e]
+value = 1.0
+source = "estimated"
+note = ""
+
+[optics.spots_per_lit_frame]
+value = 6.81647229507282
+source = "measured"
+note = ""
+
+[optics.saturated_fraction]
+value = 0.08628442945474986
+source = "measured"
+note = ""
+
+[optics.spot_sigma_focus_px]
+value = 0.26864
+source = "measured"
+note = ""
+
+[optics.spot_defocus_px_per_sl]
+value = 0.10362
+source = "measured"
+note = ""
+
+[optics.spot_focus_sl]
+value = 12.795
+source = "measured"
+note = ""
+
+[optics.spot_sigma_sweep_sd_px]
+value = 0.0568
+source = "measured"
+note = ""
+
+[optics.sheet_fwhm_up_mm]
+value = 0.28300805787504696
+source = "fitted"
+note = ""
+
+[optics.sheet_fwhm_down_mm]
+value = 0.1795611267818352
+source = "fitted"
+note = ""
+
+[optics.brightness_crossing_sd]
+value = [
+    0.1334,
+    0.1198,
+]
+source = "fitted"
+note = ""
+
+[optics.brightness_sweep_sd]
+value = 0.0
+source = "fitted"
+note = ""
+
+[particles.count]
+value = 15
+source = "from the run sheet"
+note = ""
+
+[particles.density_kg_m3]
+value = 1510.0
+source = "published, unconfirmed"
+note = ""
+
+[particles.size_classes]
+source = "given"
+note = ""
+
+[[particles.size_classes.value]]
+diameter_um = 12.8
+count = 10
+drag_coeff_s_inv = 0.71369
+drag_source = "computed"
+charge_factor = 1.0
+charge_factor_source = "given"
+relative_brightness = 1.0
+relative_brightness_source = "given"
+source = "published, unconfirmed"
+note = ""
+
+[[particles.size_classes.value]]
+diameter_um = 9.181746205630105
+count = 5
+drag_coeff_s_inv = 1.1419
+drag_source = "computed"
+charge_factor = 0.78224
+charge_factor_source = "estimated"
+relative_brightness = 0.5048073619445176
+relative_brightness_source = "fitted"
+source = "given"
+note = ""
+
+[particles.typical_speed_m_s]
+value = 0.02638143901026975
+source = "measured"
+note = ""
+
+[particles.typical_spacing_mm]
+value = 1.0111508521007209
+source = "measured"
+note = ""
+
+[particles.depth_spread_mm]
+value = 0.2101200537724713
+source = "measured"
+note = ""
+
+[particles.close_pass_rate_hz]
+value = 46.28149347364161
+source = "measured"
+note = ""
+
+[particles.class_depth_sd_mm]
+value = [
+    0.128516,
+    0.135512,
+]
+source = "measured"
+note = ""
+
+[particles.class_height_sd_mm]
+value = [
+    0.062137,
+    0.004504,
+]
+source = "measured"
+note = ""
+
+[forces.terms]
+value = [
+    "pair",
+    "trap",
+]
+source = "estimated"
+note = ""
+
+[benchmark.planar_only]
+value = false
+source = "estimated"
+note = ""
+
+[benchmark.close_pass_distance_mm]
+value = 0.5056
+source = "computed"
+note = ""
+
+[benchmark.reference_window_s]
+value = 0.08
+source = "published, unconfirmed"
+note = ""
+
+[benchmark.reference_window_kernel]
+value = "savgol_poly2"
+source = "assumed"
+note = ""
+
+[benchmark.scaling_rule]
+value = ""
+source = "estimated"
+note = ""
+
+[benchmark.tol_spacing]
+value = 0.1
+source = "estimated"
+note = ""
+
+[benchmark.tol_speed]
+value = 0.15
+source = "estimated"
+note = ""
+
+[benchmark.tol_accel]
+value = 0.15
+source = "estimated"
+note = ""
+
+[benchmark.tol_depth_close_pass]
+value = 0.2
+source = "estimated"
+note = ""
+
+[benchmark.tol_image]
+value = 0.1
+source = "estimated"
+note = ""
+
+[benchmark.tol_saturated_near_zero]
+value = 0.02
+source = "estimated"
+note = ""
+
+[benchmark.tol_background_near_zero]
+value = 0.5
+source = "estimated"
+note = ""
+
+[benchmark.tol_moving_px]
+value = 0.05
+source = "estimated"
+note = ""
+
+[benchmark.tol_subpixel_bin]
+value = 0.1
+source = "estimated"
+note = ""
+
+[benchmark.scored_crlb_max_px]
+value = 0.1
+source = "given"
+note = ""

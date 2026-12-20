@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "two_class_6p",
+  "n_frames": 400,
+  "source": {
+    "path": "frames.zip",
+    "kind": "zip_sweep_npz",
+    "sweep_pattern": "sweep_{sweep:04d}.npz",
+    "slices_per_file": 10,
+    "files": [
+      {
+        "path": "frames.zip",
+        "sha256": "21f247578f3306910f7f4814c8c1ecf517a75af5ed9b8eb341e3fdd378e39444",
+        "bytes": 282727
+      }
+    ]
+  },
+  "image": {
+    "width_px": 128,
+    "height_px": 128,
+    "bit_depth": 8,
+    "dtype": "uint8"
+  },
+  "timing": {
+    "time_unit": "s",
+    "epoch": "exposure_midpoint",
+    "raw_timestamp_meaning": "exposure_midpoint",
+    "midpoint_offset_s": 0.0,
+    "midpoint_offset_source": "known",
+    "time_origin_utc": "2026-01-01T00:00:00Z",
+    "t0_s": 0.0,
+    "dt_s": 0.0005,
+    "frame_rate_hz": 2000.0,
+    "exposure_s": 0.00019999999999999998,
+    "time_source": "synthetic",
+    "frame_times_npy": null
+  },
+  "warnings": []
+}

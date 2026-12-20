@@ -1,0 +1,36 @@
+{
+  "camera": {
+    "width_px": 288,
+    "height_px": 224,
+    "bit_depth": 8,
+    "pixel_scale_mm": 0.0439,
+    "frame_rate_hz": 4000.0,
+    "exposure_us": 124.323415,
+    "axis_signs": [
+      1,
+      1,
+      1
+    ]
+  },
+  "origin": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "n_frames": 1000,
+  "dt_frame": 0.00025,
+  "render_seed": 101,
+  "seed_sha256": "16dc368a89b428b2485484313ba67a3912ca03f2b2b42429174a4f8b3dc84e44",
+  "release_tier": "dev",
+  "units": {
+    "origin": "m",
+    "dt_frame": "s",
+    "slice_dt_s": "s"
+  },
+  "slice_dt_s": 0.00025,
+  "sweep_pattern": "sawtooth",
+  "sweep_direction": "up",
+  "turn_slice_indices": [
+    0
+  ]
+}

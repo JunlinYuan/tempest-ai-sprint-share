@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "shared_sim_15p",
+  "n_frames": 1000,
+  "source": {
+    "path": "frames.zip",
+    "kind": "zip_sweep_npz",
+    "sweep_pattern": "sweep_{sweep:04d}.npz",
+    "slices_per_file": 20,
+    "files": [
+      {
+        "path": "frames.zip",
+        "sha256": "3c71093343171a3d31bb4c00fa7e2ca52f637628e935e9eb0373bd3878d21439",
+        "bytes": 957516
+      }
+    ]
+  },
+  "image": {
+    "width_px": 288,
+    "height_px": 224,
+    "bit_depth": 8,
+    "dtype": "uint8"
+  },
+  "timing": {
+    "time_unit": "s",
+    "epoch": "exposure_midpoint",
+    "raw_timestamp_meaning": "exposure_midpoint",
+    "midpoint_offset_s": 0.0,
+    "midpoint_offset_source": "known",
+    "time_origin_utc": "2026-01-01T00:00:00Z",
+    "t0_s": 0.0,
+    "dt_s": 0.00025,
+    "frame_rate_hz": 4000.0,
+    "exposure_s": 0.000124323415,
+    "time_source": "synthetic",
+    "frame_times_npy": null
+  },
+  "warnings": []
+}

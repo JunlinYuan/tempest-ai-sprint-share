@@ -1,0 +1,337 @@
+{
+  "schema_version": "1.0",
+  "manifest_sha256": "9af91588478d4cf556c313582f70578b72fc94202c724db40728eaaad2e4c1da",
+  "setup_sha256": "82284130d210c32ed99d12c1e1e3789ea588d051a713b5fbcc9da2eeabd870f1",
+  "tracks_sha256": "5628d32d00ab2472e44bd82576e791e5ff4ff91f9101dde23e4bd4bacc555c92",
+  "observable": "track_mean_z_m",
+  "method": "1d_ordered_partition_height",
+  "class_count": 2,
+  "status": "ok",
+  "reason": "",
+  "separability": {
+    "min_sweeps": 16,
+    "n_eligible": 17,
+    "null_quantile": 0.99,
+    "null_draws": 250,
+    "min_margin_sd": 1.0,
+    "min_gap_ratio": 6.13673814063105,
+    "null_threshold": 4.23331186828579,
+    "se_floor_m": 1.6035773320437446e-05,
+    "orientation_rule": "brightness_vs_relative_brightness",
+    "cluster_median_brightness": [
+      419.44772575766365,
+      258.017252968108
+    ],
+    "brightness_ratio_hi_lo": 0.615135658447169,
+    "brightness_min_t": 7.744273363906201,
+    "brightness_min_t_threshold": 2.0
+  },
+  "tracks": [
+    {
+      "track_id": 0,
+      "size_class": 0,
+      "mass_kg": 1.6580799913597204e-12,
+      "margin": 3.7350225977244045,
+      "n_sweeps": 600,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 1,
+      "size_class": 0,
+      "mass_kg": 1.6580799913597204e-12,
+      "margin": 3.6990277535221887,
+      "n_sweeps": 600,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 2,
+      "size_class": 0,
+      "mass_kg": 1.6580799913597204e-12,
+      "margin": 1.4560571507909035,
+      "n_sweeps": 599,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 3,
+      "size_class": 0,
+      "mass_kg": 1.6580799913597204e-12,
+      "margin": 2.500347720378212,
+      "n_sweeps": 600,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 4,
+      "size_class": 1,
+      "mass_kg": 6.12000000000001e-13,
+      "margin": 2.7069463122430886,
+      "n_sweeps": 598,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 5,
+      "size_class": 0,
+      "mass_kg": 1.6580799913597204e-12,
+      "margin": 5.324733490445983,
+      "n_sweeps": 600,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 6,
+      "size_class": 0,
+      "mass_kg": 1.6580799913597204e-12,
+      "margin": 2.561784605296461,
+      "n_sweeps": 600,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 7,
+      "size_class": 0,
+      "mass_kg": 1.6580799913597204e-12,
+      "margin": 4.639529867010038,
+      "n_sweeps": 600,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 8,
+      "size_class": 0,
+      "mass_kg": 1.6580799913597204e-12,
+      "margin": 2.0909201824959696,
+      "n_sweeps": 599,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 9,
+      "size_class": 0,
+      "mass_kg": 1.6580799913597204e-12,
+      "margin": 2.2630196117815555,
+      "n_sweeps": 600,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 10,
+      "size_class": 1,
+      "mass_kg": 6.12000000000001e-13,
+      "margin": 2.7185265712825295,
+      "n_sweeps": 598,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 11,
+      "size_class": 1,
+      "mass_kg": 6.12000000000001e-13,
+      "margin": 3.2890594758091463,
+      "n_sweeps": 292,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 12,
+      "size_class": 1,
+      "mass_kg": 6.12000000000001e-13,
+      "margin": 3.483140458895828,
+      "n_sweeps": 600,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 13,
+      "size_class": 0,
+      "mass_kg": 1.6580799913597204e-12,
+      "margin": 2.413247723709532,
+      "n_sweeps": 600,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 14,
+      "size_class": 1,
+      "mass_kg": 6.12000000000001e-13,
+      "margin": 2.782596560157692,
+      "n_sweeps": 312,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 15,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 12,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 16,
+      "size_class": 1,
+      "mass_kg": 6.12000000000001e-13,
+      "margin": 3.867753020736784,
+      "n_sweeps": 287,
+      "status": "assigned",
+      "reason": ""
+    },
+    {
+      "track_id": 17,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 18,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 19,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 20,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 21,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 22,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 23,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 24,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 25,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 26,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 27,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 28,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 2,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 29,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 30,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 1,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 31,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 4,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 32,
+      "size_class": -1,
+      "mass_kg": null,
+      "margin": null,
+      "n_sweeps": 13,
+      "status": "unassigned",
+      "reason": "track shorter than averaging window"
+    },
+    {
+      "track_id": 33,
+      "size_class": 1,
+      "mass_kg": 6.12000000000001e-13,
+      "margin": 2.630561093083607,
+      "n_sweeps": 230,
+      "status": "assigned",
+      "reason": ""
+    }
+  ]
+}
