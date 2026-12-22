@@ -58,7 +58,7 @@ The [tool](../code/README.md) was exported from `9d14749a`, with the link score 
 
 The file `code/setups/15p_fit_spiff_cdf.npz` supplies the baseline correction for bias within a pixel or slice. The arrays `spots_x` and `spots_y` give cumulative distributions for individual spots. The arrays `x`, `y` and `z` give them for the reconstructed positions.
 
-The two reference files that belong in `code/src/tempest_track/_vendor/`, which are not included here, come from [annacgilbert/TEMPEST-model-bake-off](https://github.com/annacgilbert/TEMPEST-model-bake-off/tree/57b38bceb0d33aee47b8670bbcc7b4ac0f76aadd) at `57b38bceb0d33aee47b8670bbcc7b4ac0f76aadd`, under `burton-sprint/src/burton_sprint/synth_images.py` and `burton-sprint/mdtrack/mdtrack.py`.
+The two reference files that belong in `code/src/tempest_track/_vendor/` come from [annacgilbert/TEMPEST-model-bake-off](https://github.com/annacgilbert/TEMPEST-model-bake-off/tree/57b38bceb0d33aee47b8670bbcc7b4ac0f76aadd) at `57b38bceb0d33aee47b8670bbcc7b4ac0f76aadd`, under `burton-sprint/src/burton_sprint/synth_images.py` (included here) and `burton-sprint/mdtrack/mdtrack.py` (not included here).
 
 This folder contains the eight simulated practice runs and, in [final_scoring](final_scoring/README.md), the tracks of Proposed on the 20 unseen runs. The lab's software, the raw recordings and the remaining simulations are not included.
 

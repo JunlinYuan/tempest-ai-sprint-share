@@ -2,7 +2,7 @@
 
 ## Run Proposed
 
-The commands run in `code/` after the [setup](../README.md#setup), with the two reference files that the README names in place. This practice check uses the [fitted setup](setups/proposed/run_1001.toml) and [tracker settings](setups/proposed/run_1001.tracker.toml). We fitted the camera response and light-sheet profile from run 1001 and calibrated linking on its first-pass tracks. The tracker settings also switch on the second search for missed sweeps (`link.second_search_odds = 20`) and the four linking corrections (the five `[link]` entries `join_cut_tracks`, `refit_odds`, `motion_exchange_odds`, `edge_drop_probability` and `correction_scales`). These files carry the fitted values, so the example runs without another fit. The scoring reference uses the original geometry.
+The commands run in `code/` after the [setup](../README.md#setup), with `mdtrack.py`, the reference file that the README names, in place. This practice check uses the [fitted setup](setups/proposed/run_1001.toml) and [tracker settings](setups/proposed/run_1001.tracker.toml). We fitted the camera response and light-sheet profile from run 1001 and calibrated linking on its first-pass tracks. The tracker settings also switch on the second search for missed sweeps (`link.second_search_odds = 20`) and the four linking corrections (the five `[link]` entries `join_cut_tracks`, `refit_odds`, `motion_exchange_odds`, `edge_drop_probability` and `correction_scales`). These files carry the fitted values, so the example runs without another fit. The scoring reference uses the original geometry.
 
 ```sh
 case_dir=../data/run_1001/case
@@ -25,7 +25,7 @@ For run 1001, the join reports 16 identities and exits 3. A late start prevents 
 
 ## Regression checks
 
-The 32 tests in the depth, linking and kinematics modules passed. Two of them cover the second search and five the linking corrections. The other four modules cover camera response, score metrics, score statistics and seed sweeps. `uv run --frozen -m pytest tests` runs all seven modules; they passed too. Without the two reference files only the kinematics and score statistics modules run.
+The 32 tests in the depth, linking and kinematics modules passed. Two of them cover the second search and five the linking corrections. The other four modules cover camera response, score metrics, score statistics and seed sweeps. `uv run --frozen -m pytest tests` runs all seven modules; they passed too. Without `mdtrack.py` the score metrics and seed sweep modules do not load, and four tests in the camera response, depth and linking modules fail.
 
 ```sh
 uv sync --frozen

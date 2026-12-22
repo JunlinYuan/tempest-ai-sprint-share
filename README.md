@@ -2,7 +2,7 @@
 
 **Proposed** is the particle tracker we built for the [TEMPEST Burton sprint](https://github.com/annacgilbert/TEMPEST-model-bake-off/blob/main/burton-sprint/README.md). The example scores the saved tracks of Proposed on one of the eight simulated practice recordings.
 
-Two files written by colleagues are not included: `mdtrack.py` and `synth_images.py`. They are in [annacgilbert/TEMPEST-model-bake-off](https://github.com/annacgilbert/TEMPEST-model-bake-off/tree/57b38bceb0d33aee47b8670bbcc7b4ac0f76aadd) at commit `57b38bceb0d33aee47b8670bbcc7b4ac0f76aadd`, as `burton-sprint/mdtrack/mdtrack.py` and `burton-sprint/src/burton_sprint/synth_images.py`. Copy both into `code/src/tempest_track/_vendor/`. The simulator and renderer are built on them, and the tracker and scorer call them, so without them the `tempest_track` command does not start, not even with `--help`; neither do `tools/seed_sweep.py`, `tools/collect_seed_sweep.py` and the tests other than `test_kinematics.py` and `test_score_stats.py`. The setup, the frame reading below and the tools `to_tracks.py`, `trim_window.py`, `tracks_to_csv.py`, `join_tracks.py` and `join_adapter.py` need neither file. Some of our files contain short passages adapted from these two files of [annacgilbert/TEMPEST-model-bake-off](https://github.com/annacgilbert/TEMPEST-model-bake-off/tree/57b38bceb0d33aee47b8670bbcc7b4ac0f76aadd) at `57b38bce`. The steps that cut a pixel window around a spot and integrate a Gaussian over each pixel in `code/src/tempest_track/_render_parallel.py` and `code/src/tempest_track/render.py`, and the same integral in `code/tests/test_camera_response.py`, follow `synth_images.py`; the steps that sum the pair forces over all particle pairs in `code/src/tempest_track/simulate.py` follow `mdtrack.py`.
+Two files written by colleagues come from [annacgilbert/TEMPEST-model-bake-off](https://github.com/annacgilbert/TEMPEST-model-bake-off/tree/57b38bceb0d33aee47b8670bbcc7b4ac0f76aadd) at commit `57b38bceb0d33aee47b8670bbcc7b4ac0f76aadd`. `synth_images.py` is Anna Gilbert's renderer, included with her permission as `code/src/tempest_track/_vendor/synth_images.py`: an unchanged copy of `burton-sprint/src/burton_sprint/synth_images.py`. `mdtrack.py` is not included: it is `burton-sprint/mdtrack/mdtrack.py` in that repository. Copy it into `code/src/tempest_track/_vendor/`. The simulator is built on it, and the tracker and scorer call it, so without it the `tempest_track` command does not start, not even with `--help`, and `tools/seed_sweep.py` and `tools/collect_seed_sweep.py` do not run. The tests `test_score_metrics.py` and `test_seed_sweep.py` do not load, and four tests in `test_camera_response.py`, `test_depth.py` and `test_link.py` fail. The setup, the frame reading below and the tools `to_tracks.py`, `trim_window.py`, `tracks_to_csv.py`, `join_tracks.py` and `join_adapter.py` do not need it. Some of our files contain short passages adapted from these two files of [annacgilbert/TEMPEST-model-bake-off](https://github.com/annacgilbert/TEMPEST-model-bake-off/tree/57b38bceb0d33aee47b8670bbcc7b4ac0f76aadd) at `57b38bce`. The steps that cut a pixel window around a spot and integrate a Gaussian over each pixel in `code/src/tempest_track/_render_parallel.py` and `code/src/tempest_track/render.py`, and the same integral in `code/tests/test_camera_response.py`, follow `synth_images.py`; the steps that sum the pair forces over all particle pairs in `code/src/tempest_track/simulate.py` follow `mdtrack.py`.
 
 ## What this repository holds
 
@@ -16,11 +16,11 @@ Two files written by colleagues are not included: `mdtrack.py` and `synth_images
 - The lab's camera recordings and run sheets, its tracking code and notebooks, and every track, force or image made from the real recordings, other than the published tracks above: they are the lab's unpublished material.
 - The lab's own tracks and the results of the lab's corrected tracking code: they are the lab's work.
 - The frames and true positions of the 20 further simulated runs and of the other simulated sets: they were kept outside Git, in a private folder that also holds the lab's recordings.
-- `mdtrack.py` and `synth_images.py`, described above: they are our colleagues' work.
+- `mdtrack.py`, described above: it is our colleague's work.
 - The sprint's internal records (plans, briefs, decisions, reviews, reports and slides): they were written for the team.
 
 ## Setup
-The checkout takes about 620 MB. The commands below need a clone of this repository, or its extracted ZIP, with each `frames.zip` left packed, `uv` installed and, for every `tempest_track` command, the two files above in `code/src/tempest_track/_vendor/`. They start in this folder.
+The checkout takes about 620 MB. The commands below need a clone of this repository, or its extracted ZIP, with each `frames.zip` left packed, `uv` installed and, for every `tempest_track` command, `mdtrack.py` in `code/src/tempest_track/_vendor/`. They start in this folder.
 ```sh
 cd code
 uv sync --frozen --no-dev
@@ -28,7 +28,7 @@ uv sync --frozen --no-dev
 The remaining commands run in `code`. A setup that fails can be repeated in a clean shell after `unset PYTHONPATH PYTHONHOME`, with `uv sync --frozen --no-dev` there.
 
 ## Check our tracks
-With the two files in place, the practice score exits with status 1. `check.json` records `passed: false`. In `check_diagnostics.json`, `stage_results` gives about 0.030655 slices of depth error, 0 breaks and 0 swaps.
+With `mdtrack.py` in place, the practice score exits with status 1. `check.json` records `passed: false`. In `check_diagnostics.json`, `stage_results` gives about 0.030655 slices of depth error, 0 breaks and 0 swaps.
 ```sh
 uv run --frozen --no-dev -m tempest_track score --test --setup ../data/run_1001/case/setup.toml --input ../data/run_1001/ours --truth ../data/run_1001/case_truth.npz --out check.json
 ```
